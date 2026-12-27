@@ -9,10 +9,31 @@
 !*.cpp
 !*.sh
 
-# Track documentation
-!README.md
-!README.txt
+# Keep project documentation at the repository root.
+!/README.md
 !.gitignore
+
+# Selected aggregate results from the continuous analysis
+!/CRC_continuous/results/overview.tsv
+!/CRC_continuous/results/by_genus.tsv
+!/CRC_continuous/results/validation/summary.tsv
+!/CRC_continuous/results/validation/primary_shortlist.tsv
+!/CRC_continuous/results/validation/all_discovery_pairs.tsv
+!/CRC_continuous/results/drivers/summary.tsv
+!/CRC_continuous/results/sensitivity/matched_assays.tsv
+!/CRC_continuous/results/prior/same_input_summary.tsv
+!/CRC_continuous/results/figures/discovery_validation.png
+!/CRC_continuous/results/figures/shared_coverage.png
+!/CRC_continuous/results/figures/method_comparison.png
+!/CRC_continuous/results/CRC_continuous_associations.pptx
+
+# Original high versus low analysis
+!/CRC_three_cohort_comparison/results/cohort_comparison_summary.tsv
+!/CRC_three_cohort_comparison/results/Faecalibacterium_signature_summary.tsv
+
+# Local working copies
+/CRC_three_cohort_comparison 2/
+/GEO_TCGA_comparison 2/
 
 # Ignore temporary directories
 __pycache__/

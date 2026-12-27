@@ -1,0 +1,8 @@
+dataset	discoveries	tested	same_direction	supported	opposite_significant	both_screens
+AC_ICAM_16S	1019	525	303	12	23	2
+AC_ICAM_16S_matched	1019	523	299	6	22	1
+AC_ICAM_WGS	1019	509	173	6	19	5
+GSE104836	1019	751	454	0	0	0
+GSE137327	1019	201	139	0	0	0
+GSE50760	1019	241	113	0	0	0
+GSE95132	1019	102	60	0	0	0

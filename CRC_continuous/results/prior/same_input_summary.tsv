@@ -1,0 +1,13 @@
+dataset	genus	genes	high_low	continuous	overlap	same_sign_overlap
+TCGA	Fusobacterium	18837	0	0	0	0
+TCGA	Bacteroides	18837	0	0	0	0
+TCGA	Faecalibacterium	18837	310	174	169	169
+AC_ICAM_16S	Fusobacterium	16779	1277	1457	1122	1122
+AC_ICAM_16S	Bacteroides	16779	0	0	0	0
+AC_ICAM_16S	Faecalibacterium	16779	186	446	182	182
+AC_ICAM_WGS	Fusobacterium	16794	135	759	134	134
+AC_ICAM_WGS	Bacteroides	16794	0	30	0	0
+AC_ICAM_WGS	Faecalibacterium	16794	906	752	667	667
+AC_ICAM_16S_matched	Fusobacterium	16794	428	720	397	397
+AC_ICAM_16S_matched	Bacteroides	16794	0	0	0	0
+AC_ICAM_16S_matched	Faecalibacterium	16794	194	462	190	190
