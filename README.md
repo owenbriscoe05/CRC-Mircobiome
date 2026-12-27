@@ -10,9 +10,9 @@ Do tumors with higher levels of a bacterial genus show similar changes in human 
 
 The discovery analysis used 364 TCGA tumors with measurable bacterial profiles. It tested 53 genera against 18,837 human genes. Within each cohort, Spearman’s correlation (ρ) measures whether expression tends to rise or fall as the relative abundance of a genus increases.
 
-1. **Discovery.** Of 998,361 TCGA gene–genus pairs, 1,019 passed a 5% false discovery rate (FDR) threshold after Benjamini–Hochberg correction.
-2. **Coverage.** AC-ICAM 16S had usable measurements for 525 of those pairs. The other 494 lacked an eligible genus (407) or gene (87).
-3. **Follow-up.** In 246 AC-ICAM tumors, 35 pairs passed correction across those 525 tests. Of these, 12 agreed in direction with TCGA and 23 reversed direction. The remaining 490 fell short of the threshold.
+1. **Discovery:** Of 998,361 TCGA gene–genus pairs, 1,019 passed a 5% false discovery rate (FDR) threshold after Benjamini–Hochberg correction.
+2. **Coverage:** AC-ICAM 16S had usable measurements for 525 of those pairs. The other 494 lacked an eligible genus (407) or gene (87).
+3. **Follow-up:** In 246 AC-ICAM tumors, 35 pairs passed correction across those 525 tests. Of these, 12 agreed in direction with TCGA and 23 reversed direction. The remaining 490 fell short of the threshold.
 
 ![Each point compares a TCGA correlation with its AC-ICAM 16S estimate. Teal and orange highlight significant follow-up pairs with matching and opposite signs.](CRC_continuous/results/figures/discovery_validation.png)
 
@@ -44,15 +44,3 @@ The [continuous analysis](CRC_continuous/scripts/) excludes 13 TCGA profiles wit
 
 Cross-study comparisons use unique gene identifiers or exact labels where a stable ID is unavailable. The [GEO identifier code](high_low_results_renamed/) uses source annotations to resolve aliases and spreadsheet dates. The [earlier TCGA–GEO comparison](tcga_geo_comparison/) evaluates how gene matching affects the results.
 
-The repository includes analysis code and selected aggregate outputs. A full rerun requires the following local inputs.
-
-- **TCGA** gene expression from UCSC Xena, TCMA whole-exome abundance profiles, taxonomy and sample metadata in `TCGA (TCMA)/downloads/`.
-- **AC-ICAM** supplementary workbook `41591_2023_2324_MOESM4_ESM.xlsx` in `AC_ICAM/downloads/`.
-- **GEO** Bracken count tables in `abundance/` and matched sample maps and cleaned expression in `high_low_results_renamed/` for GSE95132, GSE104836, GSE137327 and GSE50760.
-- **Project inputs** consisting of the processed expression matrices, sample manifest and candidate list in `CRC_three_cohort_comparison/downloads/`, earlier gene-level results in `CRC_three_cohort_comparison/results/microbe results/`, and the slide template `CRC_three_cohort_summary.pptx` at the project root.
-
-The December 2026 run used Python 3.13 with Pillow, R 4.4 with data.table, Rcpp, ggplot2 and ragg, a C++ compiler, gzip and macOS Arial fonts. With those inputs in place, run the following from the repository root. The [runner](CRC_continuous/run.py) writes a new directory and checks the results before completing.
-
-```sh
-python3 -B CRC_continuous/run.py --output CRC_continuous/reproduction
-```
