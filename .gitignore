@@ -1,0 +1,19 @@
+# Ignore files by default
+*
+!*/
+
+# Track source code
+!*.py
+!*.R
+!*.r
+!*.cpp
+!*.sh
+
+# Track documentation
+!README.md
+!README.txt
+!.gitignore
+
+# Ignore temporary directories
+__pycache__/
+.venv/
